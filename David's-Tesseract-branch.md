@@ -6,7 +6,7 @@ Please visit the main Tesseract repository here: https://github.com/tesseract-oc
 
 This is a branch of Tesseract at b68be44 with one modification: The addition of an optional command-line argument to take a second image file.
 
-The images supplied should have exactly the same textual content and layout, otherwise the search functionality will be broken. Do not try this with images that are different in any way other than application of rudimentary filters to help text stand out.
+The images supplied should have exactly the same textual content and layout, otherwise the search functionality will be broken. **Do not try this with images that are different** in any way other than application of rudimentary filters to help text stand out.
 
 # Why #
 
