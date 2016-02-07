@@ -8,9 +8,9 @@ This is a branch of Tesseract at b68be44 with one modification: The addition of 
 
 # Why #
 
-* I wanted to use Tesseract to generate OCR data for a "cleaned-up" image, but I wanted the final searchable PDF to use my original scanned image.
-* I had difficulty generating a searchable PDF with raw hOCR data and using other tools such as hocr2pdf.
+* I wanted to use Tesseract to generate OCR data for a "cleaned-up" image, but I wanted the final searchable PDF to use my original scanned image. This means I don't have to keep a spare copy of the original image in case I need to print or share it in the future.
 * In my experience, cleaning up the PDF helped increase OCR accuracy significantly.
+* I had difficulty generating a searchable PDF with raw hOCR data and using other tools such as hocr2pdf.
 * Tesseract is already capable of generating a searchable PDF. Making it output a searchable PDF that used the original image seemed like the easiest way to get what I want.
 
 # How #
